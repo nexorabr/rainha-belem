@@ -1,0 +1,100 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Cafeteria Rainha | Café, croque e tapioca em Belém</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--ink:#17130f;--az:#2b6a74;--lar:#e0873a;--mata:#2f6b3a;--cre:#f6efe2;--pap:#fbf7ee}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}html,body{overflow-x:clip}
+body{font:400 17px/1.55 Lexend,sans-serif;color:var(--ink);background:var(--cre)}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+h1,h2,h3{font-family:Bitter,serif;font-weight:800;line-height:1.05}
+.wrap{padding:0 22px;max-width:1100px;margin:0 auto}
+.bar{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--cre);display:flex;justify-content:space-between;align-items:center;padding:10px 22px;gap:12px}
+.bar b{font:800 19px Bitter,serif;letter-spacing:.02em}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;background:var(--lar);color:var(--ink);font-weight:600;text-decoration:none;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);border-radius:4px}
+.bar .bt{min-height:40px;padding:0 14px;font-size:15px;border-color:var(--cre);box-shadow:none}
+.hero{background:var(--ink);color:var(--cre)}
+.hero .pic{aspect-ratio:4/3.1;overflow:hidden}.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:34px 22px 56px}
+.hero h1{font-size:clamp(44px,12vw,92px);margin-bottom:16px}.hero h1 em{font-style:normal;color:var(--lar)}
+.hero p{max-width:30em;margin-bottom:26px;opacity:.92}
+.hero .row{display:flex;flex-wrap:wrap;gap:14px}
+.hero .bt{border-color:var(--cre);box-shadow:4px 4px 0 var(--az)}
+.hero .bt.alt{background:transparent;color:var(--cre);box-shadow:none}
+.faixa{background:var(--lar);padding:26px 22px;display:flex;align-items:center;gap:16px;justify-content:center;text-align:left}
+.faixa strong{font:800 64px/1 Bitter,serif}.faixa span{font-weight:500;max-width:16em}
+section{padding:64px 0}
+.rot{font:600 13px Lexend;letter-spacing:.16em;text-transform:uppercase;color:var(--az);margin-bottom:12px}
+h2{font-size:clamp(34px,9vw,60px);margin-bottom:12px}
+.sub{margin-bottom:30px;max-width:34em}
+.grid{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}
+.card{background:var(--pap);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--az);border-radius:4px;overflow:hidden;min-width:0}
+.card .pic{aspect-ratio:5/4;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .ct{padding:22px}.card h3{font-size:30px;margin-bottom:8px}.card p{margin-bottom:18px}
+.tile{height:26px;background:repeating-conic-gradient(var(--az) 0 25%,var(--cre) 0 50%) 0 0/26px 26px}
+.casa{background:var(--ink);color:var(--cre)}.casa .rot{color:var(--lar)}
+.blo{display:grid;gap:18px;margin-bottom:46px;grid-template-columns:minmax(0,1fr)}
+.blo .pic{aspect-ratio:3/4;overflow:hidden;border-radius:4px}.blo .pic img{width:100%;height:100%;object-fit:cover}
+.blo h3{font-size:32px;color:var(--lar)}
+.frase{background:var(--mata);color:var(--cre);padding:76px 0}.frase p{font:800 clamp(30px,8vw,56px)/1.15 Bitter,serif;max-width:18em}
+.gal{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}.gal .pic{overflow:hidden;border-radius:4px;aspect-ratio:4/3}.gal .pic img{width:100%;height:100%;object-fit:cover}
+.dep{background:var(--az);color:var(--cre)}.dep .rot{color:var(--cre);opacity:.85}
+.dep blockquote{background:var(--pap);color:var(--ink);padding:24px;border-radius:4px;margin-bottom:20px;box-shadow:6px 6px 0 var(--ink)}
+.dep blockquote p+p{margin-top:10px}.dep cite{display:block;margin-top:14px;font-style:normal;font-weight:600}
+.est{color:#9a4e0c;letter-spacing:.1em}
+form{background:var(--pap);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--lar);padding:24px;border-radius:4px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}legend{font:800 26px Bitter,serif;margin-bottom:12px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 16px;border:2px solid var(--ink);border-radius:4px;background:var(--cre);font-weight:500}
+form label:has(input[type=checkbox]:checked){background:var(--ink);color:var(--cre)}
+form label:has(:focus-visible){outline:3px solid var(--az);outline-offset:2px}
+form input[type=text]{border:2px solid var(--ink);padding:0 14px;border-radius:4px;margin:8px 0 18px;font-family:inherit;background:#fff}
+[data-msg]{background:var(--cre);padding:14px;border-radius:4px;margin-bottom:18px;font-size:15px}
+form .bt{width:100%}
+details{border-bottom:2px solid var(--ink)}details p{padding:0 0 18px;max-width:36em}summary{font:700 20px Bitter,serif}
+.hor{background:var(--ink);color:var(--cre)}.hor .rot{color:var(--lar)}
+.hor table{border-collapse:collapse;width:100%;margin:18px 0 28px}.hor td{padding:11px 0;border-bottom:1px solid #fff3}.hor td:last-child{text-align:right}
+.hor .bt{border-color:var(--cre);box-shadow:4px 4px 0 var(--az)}
+footer{background:var(--ink);color:var(--cre);text-align:center;padding:30px 22px 110px;font-size:14px;opacity:.95;border-top:1px solid #fff3}
+.fixo{position:fixed;left:16px;right:16px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .3s}.fixo.on{transform:none}.fixo .bt{width:100%}
+@media(min-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:640px}.hero .pic{aspect-ratio:auto;order:2}.hero .tx{align-self:center;padding:60px 48px}.blo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.fixo{display:none}}
+</style></head><body>
+<header class="bar"><b>Rainha</b><a data-btn data-botao-topo class="bt" href="https://wa.me/5591993682008?text=Oi%2C%20Cafeteria%20Rainha%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></header>
+<main>
+<div class="hero"><div class="pic"><img src="img/hero.jpg" alt="Croque gratinado com ovo no prato, sobre mesa de azulejo" width="1200" height="900"></div>
+<div class="tx"><p class="rot" data-abre="0" style="color:var(--lar)">Cafeteria · Umarizal, Belém</p><h1 data-abre="1">Cafeteria <em>Rainha</em></h1><p data-abre="2">Croque, croissant, tapioca e café numa casa de mesas de azulejo e muro verde, na Rua Ferreira Pena.</p>
+<div class="row" data-cta-topo data-abre="3"><a data-btn class="bt" href="https://wa.me/5591993682008?text=Oi%2C%20Cafeteria%20Rainha%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt alt" href="#vitrine">Ver o que tem</a></div></div></div>
+<div class="faixa"><strong>4,7</strong><span>nota no Google, com 217 avaliações</span></div>
+<section id="vitrine"><div class="wrap"><p class="rot">O que sai da cozinha</p><h2>Quatro de casa</h2><p class="sub">Escolha e peça direto no WhatsApp. Os valores a gente passa na conversa.</p><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/croque.jpg" alt="Croque gratinado com ovo" loading="lazy" width="1000" height="800"></div><div class="ct"><h3>Croque gratinado com ovo</h3><p>Queijo gratinado por cima e ovo frito no centro, servido no prato da casa.</p><a data-btn class="bt" href="https://wa.me/5591993682008?text=Oi%2C%20Cafeteria%20Rainha%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20croque%20gratinado%20com%20ovo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/croissant.jpg" alt="Croissant" loading="lazy" width="1000" height="800"></div><div class="ct"><h3>Croissant</h3><p>Croissant dourado e recheado, doce ou salgado. Quem foi conta que vem bem recheado.</p><a data-btn class="bt" href="https://wa.me/5591993682008?text=Oi%2C%20Cafeteria%20Rainha%21%20Vim%20pelo%20site%20e%20quero%20pedir%20croissant.%20Quais%20sabores%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/tapioca.jpg" alt="Tapioca" loading="lazy" width="1000" height="800"></div><div class="ct"><h3>Tapioca</h3><p>Tapioca na chapa, dobrada no prato, para comer com o café da manhã.</p><a data-btn class="bt" href="https://wa.me/5591993682008?text=Oi%2C%20Cafeteria%20Rainha%21%20Vim%20pelo%20site%20e%20quero%20pedir%20tapioca.%20Quais%20recheios%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café" loading="lazy" width="1000" height="800"></div><div class="ct"><h3>Café</h3><p>Xícara com pires, do jeito de sentar e ficar um tempo na mesa de azulejo.</p><a data-btn class="bt" href="https://wa.me/5591993682008?text=Oi%2C%20Cafeteria%20Rainha%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20caf%C3%A9.%20O%20que%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<div class="tile"></div>
+<section class="frase"><div class="wrap"><p data-palavras>Mesa de azulejo, muro de folhas e um café para ficar um tempo.</p></div></section>
+<section class="casa"><div class="wrap"><p class="rot">A casa</p><h2>Entre e sente</h2><p class="sub">Salão, pátio e mesas ao ar livre, no meio das plantas.</p>
+<div class="blo" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Mesa de azulejo e cadeiras no salão" loading="lazy" width="1200" height="840"></div><div><h3>O salão</h3><p>Balcão de pedra, mesas de azulejo colorido e cadeiras pretas. É o primeiro cenário de quem entra.</p></div></div>
+<div class="blo" data-entra="foto"><div class="pic"><img src="img/patio.jpg" alt="Mesa de azulejo e parede com folhagem" loading="lazy" width="900" height="1200"></div><div><h3>O muro verde</h3><p>Uma parede de folhas separa o salão do pátio. Quem foi diz que o espaço é aconchegante, bonito e arborizado.</p></div></div>
+<div class="blo" data-entra="foto"><div class="pic"><img src="img/mesas.jpg" alt="Pátio com mesas pretas e pergolado" loading="lazy" width="900" height="1200"></div><div><h3>O pátio</h3><p>Mesas pretas sob o pergolado, rodeadas de plantas. Bom para um café com calma.</p></div></div></div></section>
+<section><div class="wrap"><p class="rot">Galeria</p><h2>Detalhes da mesa</h2><p class="sub">Louça, azulejo e folhagem: o que a gente vê quando senta.</p><div class="gal">
+<div class="g" data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="Mesa com croissant, café e água" loading="lazy" width="1200" height="900"></div></div>
+<div class="g" data-entra="foto"><div class="pic"><img src="img/azulejo.jpg" alt="Mesa de azulejo no salão" loading="lazy" width="1200" height="800"></div></div>
+<div class="g" data-entra="foto"><div class="pic"><img src="img/muro.jpg" alt="Muro de folhagem no pátio" loading="lazy" width="1200" height="520"></div></div>
+<div class="g" data-entra="foto"><div class="pic"><img src="img/ceu.jpg" alt="Pergolado e plantas no pátio" loading="lazy" width="1200" height="686"></div></div></div></div></section>
+<section class="dep"><div class="wrap"><p class="rot">No Google</p><h2>Quem deu 5 estrelas</h2><p class="sub">Avaliações de clientes, do jeito que foram escritas.</p>
+<blockquote data-entra="sobe"><p class="est">★★★★★</p><p>Experiência excelente no Café Rainha! Fui com minha esposa e o local é muito agradável, aconchegante e perfeito para um café com calma. A tapioca caprese estava sensacional, bem recheada e saborosa e o croque madame foi um dos melhores que já comi na vida kkk. Atendimento atencioso e ambiente bonito. Com certeza vou voltar e recomendo para quem quer um café da manhã de qualidade!</p><p>O croissant de Nutella com morango chegou tão bonito e apetitoso que não deu tempo de tirar foto 😂</p><p>⭐⭐⭐⭐⭐</p><cite>Moacir M. · no Google</cite></blockquote>
+<blockquote><p class="est">★★★★★</p><p>Cafeteria incrível e com preço justo para a qualidade que oferece. Já fui em várias cafeterias e o custo benefício do rainha é muito bom! Cardápio variado e Atendimento incrível! A comida estava saborosa demais. Pedi um cuscuz com queijo minas e ovo e uma mocha.  Extremamente  delicioso ! ♥️🙏🏼</p><cite>Lana A. · no Google</cite></blockquote>
+<blockquote><p class="est">★★★★★</p><p>o melhor croissant que já comi, salgado e doces bem recheados! atendimento excelente por serem gentis e atenciosos. o local também é muito agradável com músicas boas. indico muitooo, para encontros e até comemorar aniversário ✨</p><cite>Izabelly L. · no Google</cite></blockquote></div></section>
+<section><div class="wrap"><p class="rot">Monte o pedido</p><h2>Escolha e mande</h2><p class="sub">A mensagem sai pronta no seu WhatsApp.</p>
+<form data-pedido="5591993682008" data-oi="Oi, Cafeteria Rainha! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="croque gratinado com ovo">Croque gratinado com ovo</label><label><input type="checkbox" value="croissant">Croissant</label><label><input type="checkbox" value="tapioca">Tapioca</label><label><input type="checkbox" value="café">Café</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Cafeteria Rainha! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5591993682008" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section style="padding-top:0"><div class="wrap"><p class="rot">Dúvidas</p><h2>Antes de pedir</h2><br>
+<details><summary>Como faço um pedido?</summary><p>Escolha acima e envie no WhatsApp, (91) 99368-2008. A conversa começa com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abre?</summary><p>Todos os dias, das 7h às 12h e das 15h às 20h.</p></details>
+<details><summary>Onde fica?</summary><p>Rua Ferreira Pena, 276, Umarizal, Belém, Pará.</p></details></div></section>
+<section class="hor"><div class="wrap"><p class="rot">Horário e endereço</p><h2>Venha tomar um café</h2>
+<table><tr><td>Segunda a domingo</td><td>7h às 12h</td></tr><tr><td></td><td>15h às 20h</td></tr></table>
+<p style="margin-bottom:26px">R. Ferreira Pena, 276, Umarizal<br>Belém, PA, 66050-140<br>WhatsApp (91) 99368-2008</p>
+<a data-btn class="bt" href="https://wa.me/5591993682008?text=Oi%2C%20Cafeteria%20Rainha%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></section>
+</main><footer>Cafeteria Rainha · Umarizal, Belém</footer>
+<div class="fixo" id="fixo"><a data-btn class="bt" href="https://wa.me/5591993682008?text=Oi%2C%20Cafeteria%20Rainha%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
